@@ -1,7 +1,7 @@
 Welcome to the Mario Kart Wii: Limitless wiki! This wiki will explain all the features introduced in Limitless such as character and vehicle stat changes, item probability changes, codes, and more!
 
 # Overview
-'''Mario Kart Wii: Limitless''' is a [distribution ](https://wiki.tockdom.com/wiki/Distribution)created by [TheSuperArtistGamerMKWL](https://wiki.tockdom.com/wiki/User:TheSuperArtistGamerMKWL). The distribution has the following features:
+"Mario Kart Wii: Limitless" is a [distribution ](https://wiki.tockdom.com/wiki/Distribution)created by [TheSuperArtistGamerMKWL](https://wiki.tockdom.com/wiki/User:TheSuperArtistGamerMKWL). The distribution has the following features:
 
 * Vehicles have rebalanced and reimagined stats and playstyles, allowing for a more balanced and varied playing field for both casual and competitive play;
 * Characters have redistributed stat bonuses, allowing each character to have their own distinct niche;
