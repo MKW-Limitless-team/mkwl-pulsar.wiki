@@ -18,7 +18,7 @@ Welcome to the Mario Kart Wii: Limitless wiki! This wiki will explain all the fe
 * KogMawMain, for some of the vehicle concepts, and his help in making edits to the StaticR.rel files for character A2 and A3 acceleration bonuses.
 * [Gaberboo](https://github.com/Gaberboo), for his help in setting up/testing the custom region and various codes, and for making some quality-of-life codes specifically for the distribution.
 * ωhimsii, for creating useful [BMG](https://wiki.tockdom.com/wiki/BMG_(File_Format)) files for the menus.
-* [TheBeefBai](https://wiki.tockdom.com/wiki/User:TheBeefBai), for creating a custom Code.pul file for the distribution to make certain codes toggleable as menu options.
+* [TheBeefBai](https://github.com/TheBeefBai), for creating a custom Code.pul file for the distribution to make certain codes toggleable as menu options.
 * [Blazico ](https://github.com/Blazico1)and [Davidnwky](https://github.com/nwoik), for their development of Limitless' WiiLink instance.
 * The Limitless Council, for being an outstanding help in the community at various points in the distribution's lifespan with their testing and feedback.
 
