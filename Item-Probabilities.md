@@ -2,7 +2,7 @@ Item Probabilities for each room size
 
 # 2 Players
 
-<img width="917" height="474" alt="2 jpg" src="https://github.com/user-attachments/assets/8cb16518-bb08-4eb8-b57b-36ca2bba7adf" />
+<img width="1835" height="949" alt="2 jpg" src="https://github.com/user-attachments/assets/8cb16518-bb08-4eb8-b57b-36ca2bba7adf" />
 
 # 3 Players
 
