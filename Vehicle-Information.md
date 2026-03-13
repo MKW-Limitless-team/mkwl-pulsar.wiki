@@ -1,6 +1,6 @@
 This page {explain will come later}
 
-# Lightweight Vehicles
+# Lightweight Karts
 
 <img width="810" height="392" alt="image" src="https://github.com/user-attachments/assets/871c37ea-ef72-48e9-aa1b-2c56d2348615" />
 
@@ -14,6 +14,8 @@ This page {explain will come later}
 
 <img width="810" height="392" alt="image" src="https://github.com/user-attachments/assets/04ee23fc-46fb-44cc-930a-d413e852564f" />
 
+# Lightweight Bikes
+
 <img width="810" height="392" alt="image" src="https://github.com/user-attachments/assets/7edf2b95-83d3-4f03-a893-ceb3699f45b3" />
 
 <img width="810" height="392" alt="image" src="https://github.com/user-attachments/assets/22015aea-fe7a-4e37-813e-a529d428dc6a" />
@@ -26,7 +28,7 @@ This page {explain will come later}
 
 <img width="810" height="392" alt="image" src="https://github.com/user-attachments/assets/3001780f-7731-4e73-aedc-c3d9ec353b58" />
 
-# Midweight Vehicles
+# Midweight Karts
 
 <img width="810" height="392" alt="image" src="https://github.com/user-attachments/assets/6aa3fe86-3792-4720-a3da-9b1a707d0c04" />
 
@@ -40,6 +42,8 @@ This page {explain will come later}
 
 <img width="810" height="392" alt="image" src="https://github.com/user-attachments/assets/bd11c119-9ce3-422a-bf87-53565717cb67" />
 
+# Midweight Bikes
+
 <img width="810" height="392" alt="image" src="https://github.com/user-attachments/assets/71ca6cab-6847-4370-b15b-5d9622ffa295" />
 
 <img width="810" height="392" alt="image" src="https://github.com/user-attachments/assets/3e1fc02c-cfb8-453b-b572-b37da483ecde" />
@@ -52,7 +56,7 @@ This page {explain will come later}
 
 <img width="810" height="392" alt="image" src="https://github.com/user-attachments/assets/4c08d660-5944-4a74-b822-fb374bc4d098" />
 
-# Heavyweight Vehicles
+# Heavyweight Karts
 
 <img width="810" height="392" alt="image" src="https://github.com/user-attachments/assets/bd10b26e-c6ea-4f02-a7cd-8f63a9527d19" />
 
@@ -65,6 +69,8 @@ This page {explain will come later}
 <img width="810" height="392" alt="image" src="https://github.com/user-attachments/assets/cff948a3-82ec-4927-91f4-5ad74fd81e4d" />
 
 <img width="810" height="392" alt="image" src="https://github.com/user-attachments/assets/7a457df6-9fd6-47a4-9580-9a16522c3007" />
+
+# Heavyweight Bike
 
 <img width="810" height="392" alt="image" src="https://github.com/user-attachments/assets/dde8ec5f-95d8-4e25-9d3e-4e4e7aa3f97e" />
 
