@@ -67,3 +67,9 @@ This page {explain will come later}
 ## Honeycoupe
 
 ## Standard Bike L
+
+## Flame Runner
+
+## Wario Bike
+
+## Shooting Star
