@@ -1,4 +1,4 @@
-This page hosts information regarding characters, their stat spreads, and vehicles that pair well with their stats. For a comprehensive breakdown of all their stats, look at the Character Stat Sheet linked in Overview -> Important Links.
+This page hosts information regarding characters, their stat spreads, and vehicles that pair well with their stats. For a comprehensive breakdown of all their stats, look at the Character Stat Sheet linked in Home -> Important Links.
 
 # Lightweight Characters
 
