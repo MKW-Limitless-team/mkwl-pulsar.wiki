@@ -25,7 +25,7 @@ Welcome to the Mario Kart Wii: Limitless wiki! This wiki will explain all the fe
 # Important Links
 * Latest Release: https://drive.google.com/file/d/1tnP5yarkKlgkJwGsLmnBzqXLCqJoIHMF
 
-* Changelog: [will be a txt file probably]
+* Changelog: [will either be a txt file or a link to the releases page]
 
 * Tockdom Wiki Link: https://wiki.tockdom.com/wiki/Mario_Kart_Wii:_Limitless
 
