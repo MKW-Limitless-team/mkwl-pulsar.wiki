@@ -1,4 +1,4 @@
-Item Probabilities for each room size
+This mod has unique item probabilities for each room size. These are the probabilities.
 
 ## 2 Players
 
