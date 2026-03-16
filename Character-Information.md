@@ -1,4 +1,4 @@
-This page {explain will come later}
+This page hosts information regarding characters, their stat spreads, and vehicles that pair well with their stats.
 
 # Lightweight Characters
 
