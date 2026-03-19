@@ -22,9 +22,7 @@ Welcome to the Mario Kart Wii: Limitless wiki! This wiki will explain all the fe
 * ωhimsii, for creating useful [BMG](https://wiki.tockdom.com/wiki/BMG_(File_Format)) files for the menus, as well as a custom [BRSAR](https://wiki.tockdom.com/wiki/BRSAR) file for the distribution's soundtrack.
 * The Limitless Council, for being an outstanding help in the community at various points in the distribution's lifespan with their testing and feedback, as well as various members of the community for providing Staff Ghosts and testing feedback.
 # Important Links
-* Latest Release: https://drive.google.com/file/d/1tnP5yarkKlgkJwGsLmnBzqXLCqJoIHMF
-
-* Changelog: [will either be a txt file or a link to the releases page]
+* Latest Release + Changelog: https://github.com/MKW-Limitless-team/mkwl-pulsar/releases/tag/V7.0
 
 * Tockdom Wiki Link: https://wiki.tockdom.com/wiki/Mario_Kart_Wii:_Limitless
 
