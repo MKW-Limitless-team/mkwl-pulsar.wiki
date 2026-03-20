@@ -28,9 +28,9 @@ Welcome to the Mario Kart Wii: Limitless wiki! This wiki will explain all the fe
 
 * Discord Server: https://discord.gg/QRaPcb6sxs
 
-* Character Stat Sheet: https://docs.google.com/spreadsheets/d/17eJpLp9CL-5Xlpcdo9ae06EZFHG24y914zdM4a52LAk/edit?gid=0#gid=0
+* Character Stat Sheet: https://docs.google.com/spreadsheets/d/1E6MYAj31qUN6nRh5RjgulruEQzglOIhR6SZqFdFunH4/edit?usp=sharing
 
-* Vehicle Stat Sheet: https://docs.google.com/spreadsheets/d/1KV-LwAcGgfmeYzjAIFxhpYgGl0VjSRxxJFCY4V0mLcg/edit?gid=0#gid=0
+* Vehicle Stat Sheet: https://docs.google.com/spreadsheets/d/1V0gh_W2jiXRLX4fJwPa410c8LIJkL7-7-JJXuf6j1qI/edit?usp=sharing
 
 * Combo Compare: https://app.blazico.nl/
 
