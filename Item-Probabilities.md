@@ -7,7 +7,6 @@ This mod has unique item probabilities for each room size. These are the probabi
 | 1st | 65 | 0  | 75 | 40 | 0  | 0  | 0  | 0 | 0 | 0  | 0 | 0  | 0 | 0  | 0  | 0 | 0  | 0 | 20 |
 | 2nd | 10 | 35 | 5  | 5  | 30 | 30 | 15 | 0 | 0 | 10 | 0 | 15 | 0 | 10 | 10 | 0 | 15 | 0 | 10 |
 
-
 ## 3 Players
 
 |||||||||||||||||||||
@@ -15,9 +14,6 @@ This mod has unique item probabilities for each room size. These are the probabi
 | 1st | 65 | 0  | 75 | 40 | 0  | 0  | 0  | 0  | 0 | 0  | 0  | 0  | 0 | 0  | 0  | 0 | 0  | 0  | 20 |
 | 2nd | 10 | 35 | 10 | 10 | 35 | 20 | 15 | 0  | 0 | 0  | 0  | 10 | 5 | 10 | 10 | 0 | 15 | 5  | 10 |
 | 3rd | 0  | 5  | 0  | 0  | 20 | 35 | 5  | 10 | 0 | 30 | 30 | 10 | 5 | 10 | 10 | 0 | 15 | 15 | 0  |
-
-
-
 
 ## 4 Players
 
@@ -27,9 +23,6 @@ This mod has unique item probabilities for each room size. These are the probabi
 | 2nd | 20 | 40 | 15 | 15 | 40 | 10 | 10 | 0  | 0 | 0  | 0  | 10 | 0  | 0  | 10 | 0  | 15 | 0  | 15 |
 | 3rd | 0  | 15 | 0  | 5  | 35 | 25 | 10 | 15 | 0 | 10 | 15 | 10 | 10 | 10 | 10 | 0  | 15 | 15 | 0  |
 | 4th | 0  | 0  | 0  | 0  | 10 | 45 | 0  | 10 | 0 | 40 | 50 | 5  | 5  | 5  | 10 | 10 | 0  | 10 | 0  |
-
-
-
 
 ## 5 Players
 
@@ -41,9 +34,6 @@ This mod has unique item probabilities for each room size. These are the probabi
 | 4th | 0  | 0  | 0  | 0  | 20 | 40 | 10 | 20 | 0 | 25 | 30 | 5  | 10 | 10 | 10 | 0  | 5  | 15 | 0  |
 | 5th | 0  | 0  | 0  | 0  | 0  | 50 | 0  | 0  | 0 | 55 | 70 | 0  | 0  | 0  | 0  | 25 | 0  | 0  | 0  |
 
-
-
-
 ## 6 Players
 
 |||||||||||||||||||||
@@ -54,9 +44,6 @@ This mod has unique item probabilities for each room size. These are the probabi
 | 4th | 0  | 0  | 0  | 0  | 40 | 40 | 10 | 20 | 0  | 5  | 20 | 5  | 20 | 15 | 10 | 0  | 5  | 10 | 0  |
 | 5th | 0  | 0  | 0  | 0  | 0  | 60 | 0  | 0  | 0  | 55 | 70 | 0  | 0  | 0  | 0  | 15 | 0  | 0  | 0  |
 | 6th | 0  | 0  | 0  | 0  | 0  | 15 | 0  | 0  | 30 | 40 | 45 | 0  | 0  | 0  | 0  | 70 | 0  | 0  | 0  |
-
-
-
 
 ## 7 Players
 
@@ -70,9 +57,6 @@ This mod has unique item probabilities for each room size. These are the probabi
 | 6th | 0  | 0  | 0  | 0  | 0  | 60 | 0  | 0  | 0  | 55 | 70 | 0  | 0  | 0  | 0  | 15 | 0  | 0  | 0  |
 | 7th | 0  | 0  | 0  | 0  | 0  | 15 | 0  | 0  | 30 | 40 | 45 | 0  | 0  | 0  | 0  | 70 | 0  | 0  | 0  |
 
-
-
-
 ## 8 Players
 
 |||||||||||||||||||||
@@ -85,8 +69,6 @@ This mod has unique item probabilities for each room size. These are the probabi
 | 6th | 0  | 0  | 0  | 0  | 0  | 65 | 0  | 0  | 0  | 50 | 55 | 0  | 10 | 10 | 0  | 5  | 0  | 5  | 0  |
 | 7th | 0  | 0  | 0  | 0  | 0  | 60 | 0  | 0  | 0  | 55 | 70 | 0  | 0  | 0  | 0  | 15 | 0  | 0  | 0  |
 | 8th | 0  | 0  | 0  | 0  | 0  | 15 | 0  | 0  | 30 | 40 | 45 | 0  | 0  | 0  | 0  | 70 | 0  | 0  | 0  |
-
-
 
 ## 9 Players
 
@@ -102,8 +84,6 @@ This mod has unique item probabilities for each room size. These are the probabi
 | 8th | 0  | 0  | 0  | 0  | 0  | 25 | 0  | 0  | 15 | 55 | 60 | 0  | 0  | 0  | 0  | 45 | 0  | 0  | 0  |
 | 9th | 0  | 0  | 0  | 0  | 0  | 15 | 0  | 0  | 30 | 40 | 45 | 0  | 0  | 0  | 0  | 70 | 0  | 0  | 0  |
 
-
-
 ## 10 Players
 
 |||||||||||||||||||||
@@ -118,8 +98,6 @@ This mod has unique item probabilities for each room size. These are the probabi
 | 8th  | 0  | 0  | 0  | 0  | 0  | 60 | 0  | 0  | 0  | 55 | 70 | 0  | 0  | 0  | 0  | 15 | 0  | 0  | 0  |
 | 9th  | 0  | 0  | 0  | 0  | 0  | 25 | 0  | 0  | 15 | 55 | 60 | 0  | 0  | 0  | 0  | 45 | 0  | 0  | 0  |
 | 10th | 0  | 0  | 0  | 0  | 0  | 15 | 0  | 0  | 30 | 40 | 45 | 0  | 0  | 0  | 0  | 70 | 0  | 0  | 0  |
-
-
 
 ## 11 Players
 
@@ -137,7 +115,6 @@ This mod has unique item probabilities for each room size. These are the probabi
 | 10th | 0  | 0  | 0  | 0  | 0  | 25 | 0  | 0  | 15 | 55 | 60 | 0  | 0  | 0  | 0  | 45 | 0  | 0  | 0  |
 | 11th | 0  | 0  | 0  | 0  | 0  | 15 | 0  | 0  | 30 | 40 | 45 | 0  | 0  | 0  | 0  | 70 | 0  | 0  | 0  |
 
-
 ## 12 Players
 
 |||||||||||||||||||||
@@ -154,5 +131,3 @@ This mod has unique item probabilities for each room size. These are the probabi
 | 10th | 0  | 0  | 0  | 0  | 0  | 60 | 0  | 0  | 0  | 55 | 70 | 0  | 0  | 0  | 0  | 15 | 0  | 0  | 0  |
 | 11th | 0  | 0  | 0  | 0  | 0  | 25 | 0  | 0  | 15 | 55 | 60 | 0  | 0  | 0  | 0  | 45 | 0  | 0  | 0  |
 | 12th | 0  | 0  | 0  | 0  | 0  | 15 | 0  | 0  | 30 | 40 | 45 | 0  | 0  | 0  | 0  | 70 | 0  | 0  | 0  |
-
-
