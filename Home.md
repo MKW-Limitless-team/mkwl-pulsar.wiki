@@ -22,16 +22,16 @@ Welcome to the Mario Kart Wii: Limitless wiki! This wiki will explain all the fe
 * ωhimsii, for creating useful [BMG](https://wiki.tockdom.com/wiki/BMG_(File_Format)) files for the menus, as well as a custom [BRSAR](https://wiki.tockdom.com/wiki/BRSAR) file for the distribution's soundtrack.
 * The Limitless Council, for being an outstanding help in the community at various points in the distribution's lifespan with their testing and feedback, as well as various members of the community for providing Staff Ghosts and testing feedback.
 # Important Links
-* Latest Release + Changelog: https://github.com/MKW-Limitless-team/mkwl-pulsar/releases/tag/V7.0
+* [Latest Release + Changelog](https://github.com/MKW-Limitless-team/mkwl-pulsar/releases/tag/V7.0)
 
-* Tockdom Wiki Link: https://wiki.tockdom.com/wiki/Mario_Kart_Wii:_Limitless
+* [Tockdom Wiki](https://wiki.tockdom.com/wiki/Mario_Kart_Wii:_Limitless)
 
-* Discord Server: https://discord.gg/QRaPcb6sxs
+* [Discord Server](https://discord.gg/QRaPcb6sxs)
 
-* Character Stat Sheet: https://docs.google.com/spreadsheets/d/1E6MYAj31qUN6nRh5RjgulruEQzglOIhR6SZqFdFunH4/edit?usp=sharing
+* [Character Stat Sheet](https://docs.google.com/spreadsheets/d/1E6MYAj31qUN6nRh5RjgulruEQzglOIhR6SZqFdFunH4/edit?usp=sharing)
 
-* Vehicle Stat Sheet: https://docs.google.com/spreadsheets/d/1V0gh_W2jiXRLX4fJwPa410c8LIJkL7-7-JJXuf6j1qI/edit?usp=sharing
+* [Vehicle Stat Sheet](https://docs.google.com/spreadsheets/d/1V0gh_W2jiXRLX4fJwPa410c8LIJkL7-7-JJXuf6j1qI/edit?usp=sharing)
 
-* Combo Compare: https://app.blazico.nl/
+* [Combo Compare](https://app.blazico.nl/)
 
 <img width="879" height="494" alt="Screenshot_2024-02-03_185808" src="https://github.com/user-attachments/assets/38eb9f81-3e3c-415d-9f31-e759fee3d243" />
