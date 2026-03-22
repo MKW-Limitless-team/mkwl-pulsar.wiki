@@ -24,7 +24,7 @@ Welcome to the Mario Kart Wii: Limitless wiki! This wiki will explain all the fe
 # Important Links
 * [Latest Release + Changelog](https://github.com/MKW-Limitless-team/mkwl-pulsar/releases/tag/V7.0)
 
-* [Tockdom Wiki](https://wiki.tockdom.com/wiki/Mario_Kart_Wii:_Limitless)
+* [Tockdom Wiki Page](https://wiki.tockdom.com/wiki/Mario_Kart_Wii:_Limitless)
 
 * [Discord Server](https://discord.gg/QRaPcb6sxs)
 
