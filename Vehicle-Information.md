@@ -1,4 +1,4 @@
-This page hosts information regarding vehicles, their stat spreads, and unique traits they may have. For a comprehensive breakdown of all their stats, look at the Vehicle Stat Sheet linked in Home -> Important Links.
+This page hosts information regarding vehicles, their stat spreads, and unique traits they may have. For a comprehensive breakdown of all their stats, look at the [Vehicle Stat Sheet](https://docs.google.com/spreadsheets/d/1V0gh_W2jiXRLX4fJwPa410c8LIJkL7-7-JJXuf6j1qI/edit?usp=sharing).
 
 # Lightweight Karts
 
