@@ -34,4 +34,6 @@ Welcome to the Mario Kart Wii: Limitless wiki! This wiki will explain all the fe
 
 * [Combo Compare](https://app.blazico.nl/)
 
+* [Basic Track Info](https://docs.google.com/spreadsheets/d/1D4A9I4K1OLvG0dI59SzUrMZUdzaYENSgDQ1c_615-uU/edit?usp=sharing)
+
 <img width="879" height="494" alt="Screenshot_2024-02-03_185808" src="https://github.com/user-attachments/assets/38eb9f81-3e3c-415d-9f31-e759fee3d243" />
