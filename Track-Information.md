@@ -1,6 +1,4 @@
-[WIP] This page has info on every track in the mod.
-
-## Default Order
+This page has info on every track in the mod.
 
 |      Cup     |          Track          | Version |  Author  |         Song        |
 |:------------:|:-----------------------:|:-------:|:--------:|:-------------------:|
