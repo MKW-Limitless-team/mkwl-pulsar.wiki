@@ -1,3 +1,11 @@
+[awaiting video]
+
+**Installation Tutorial**
+
+[<img width="480" height="270" alt="0" src="https://github.com/user-attachments/assets/5f7d5ce5-c90d-4ece-acf0-68f527140224" />](https://youtu.be/Gr1h1szScP0)
+
+**v7.0 Release Trailer**
+
 [<img width="480" height="270" alt="563738941-ff154573-9edd-47c9-bc9a-69f50362f503" src="https://github.com/user-attachments/assets/21cf515a-f0a6-4412-a792-e338789eb641" />](https://youtu.be/c5ZLwDC8f5A)
 
 **v6.0 Release Trailer**
@@ -9,10 +17,6 @@
 [<img width="480" height="272" alt="562665755-2837ff2a-3f7c-480b-8584-1044a0bb1826" src="https://github.com/user-attachments/assets/b5138697-7a8b-4354-aa06-81bdd80b8fdf" />](https://youtu.be/uuvvOINxyaQ)
 
 **v1.0 Announcement Trailer**
-
-[awaiting video]
-
-**Installation Tutorial**
 
 [<img width="480" height="268" alt="0" src="https://github.com/user-attachments/assets/9549c5c7-2c5d-4908-aed0-0f33684a9ad8" />](https://www.youtube.com/playlist?list=PL4ZVfBYw5sq7sAlp-eI3m6N0igl2s_oqV)
 
