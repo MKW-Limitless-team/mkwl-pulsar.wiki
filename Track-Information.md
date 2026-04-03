@@ -9,7 +9,7 @@ This page has info on every track in the mod.
 
 |    Cup   |           Track           | Version |     Author    |         Song        |
 |:--------:|:-------------------------:|:-------:|:-------------:|:-------------------:|
-|          | [SRB2K Green Hill Zone](https://wiki.tockdom.com/wiki/SRB2K_Green_Hill_Zone) (4) | v1.0    | [Hollend](https://wiki.tockdom.com/wiki/Hollend)       | [You Can Do Anything](https://www.youtube.com/watch?v=7fzMxxyklTw) |
+|          | [SRB2K Green Hill Zone](https://wiki.tockdom.com/wiki/SRB2K_Green_Hill_Zone) (4) | v1.0    | [Hollend](https://wiki.tockdom.com/wiki/Hollend)       | [You Can Do Anything (Instrumental)](https://youtu.be/MxorAJxDdpk) |
 | 1-Up Cup | [Goomba Circuit](https://wiki.tockdom.com/wiki/Goomba_Circuit) (5)        | v1.2    | [UmbreonTurtle](https://wiki.tockdom.com/wiki/UmbreonTurtle) | [Springtime Breeze](https://www.youtube.com/watch?v=RXGR6xg6xOo)   |
 |     <img width="64" height="64" alt="Mario_Kart_Wii_-_Limitless_1-Up_Cup" src="https://github.com/user-attachments/assets/23b3e0db-36d3-4ec8-bb74-c8b214766b5b" />     | [Eventide Gorge](https://wiki.tockdom.com/wiki/Eventide_Gorge) (6)        | v1.1    | [Cal](https://wiki.tockdom.com/wiki/Cal)          | [Try, Try Again](https://www.youtube.com/watch?v=je3c5xMRyEM)      |
 |          | [Toad's Temple](https://wiki.tockdom.com/wiki/Toad%27s_Temple) (7)         | v2.0    | [LucioWins](https://wiki.tockdom.com/wiki/LucioWins)    | [Mayahem Temple](https://www.youtube.com/watch?v=v7G89M5ntGA)      |
@@ -67,7 +67,7 @@ This page has info on every track in the mod.
 |-----------------|-------------------------|---------|----------------|--------------------|
 |                 | [Coin Heaven](https://wiki.tockdom.com/wiki/Coin_Heaven) (36)        | v2.2    | [TacoJosh](https://wiki.tockdom.com/wiki/TacoJosh)       | [VS: Sky](https://www.youtube.com/watch?v=tFUuhxMck1w)            |
 | Purple Coin Cup | [The Grand Archives](https://wiki.tockdom.com/wiki/The_Grand_Archives) (37) | v1.1    | [Metabus](https://wiki.tockdom.com/wiki/Metabus)        | [The Grand Archives](https://www.youtube.com/watch?v=mqDFsLrlrVY) |
-|        <img width="64" height="64" alt="Mario_Kart_Wii_-_Limitless_Purple_Coin_Cup" src="https://github.com/user-attachments/assets/8efde488-3176-426d-b242-18ac3b6ca168" />        | [Midnight Museum](https://wiki.tockdom.com/wiki/Midnight_Museum) (38)    | v1.2    | [SquireTurnbolt](https://wiki.tockdom.com/wiki/SquireTurnbolt) | [DS Twilight House](https://www.youtube.com/watch?v=C1CFxUvi8GU)  |
+|        <img width="64" height="64" alt="Mario_Kart_Wii_-_Limitless_Purple_Coin_Cup" src="https://github.com/user-attachments/assets/8efde488-3176-426d-b242-18ac3b6ca168" />        | [Midnight Museum](https://wiki.tockdom.com/wiki/Midnight_Museum) (38)    | v1.2    | [SquireTurnbolt](https://wiki.tockdom.com/wiki/SquireTurnbolt) | [Wonder Museum (First)](https://youtu.be/kz6b8N08rCA) [(Final)](https://youtu.be/lQ_zcShOPTw)  |
 |                 | [Shy Guy Lumber Co.](https://wiki.tockdom.com/wiki/Shy_Guy_Lumber_Co.) (39) | v1.2.5  | [Metabus](https://wiki.tockdom.com/wiki/Metabus)      | [Canopy Chaos](https://www.youtube.com/watch?v=HmUI4puIK1g)       |
 
 | Cup           | Track                    | Version | Author      | Song                |
@@ -164,6 +164,6 @@ This page has info on every track in the mod.
 | Cup         | Track                             | Version | Author             | Song               |
 |-------------|-----------------------------------|---------|--------------------|--------------------|
 |             | [Cosmic Causeway](https://wiki.tockdom.com/wiki/Cosmic_Causeway) (92)              | v1.3    | [Mickeyman713](https://wiki.tockdom.com/wiki/Mickeyman713)      | [Pest of the Cosmos](https://www.youtube.com/watch?v=Abf3Ujxv6YM) |
-| Rainbow Cup | [Aqua Dungeon](https://wiki.tockdom.com/wiki/Aqua_Dungeon) (93)                 | v2.3    | [ZPL](https://wiki.tockdom.com/wiki/ZPL)               | [Water Temple](https://www.youtube.com/watch?v=7LTAL5zB2w8)       |
+| Rainbow Cup | [Aqua Dungeon](https://wiki.tockdom.com/wiki/Aqua_Dungeon) (93)                 | v2.3    | [ZPL](https://wiki.tockdom.com/wiki/ZPL)               | [Waterfall](https://youtu.be/DVUh7caufKU)       |
 |     <img width="64" height="64" alt="Mario_Kart_Wii_-_Limitless_Rainbow_Cup" src="https://github.com/user-attachments/assets/33ccdad7-a5c8-4ee2-be9d-521e1492472b" />        | [Garden of Dreams](https://wiki.tockdom.com/wiki/Garden_of_Dreams) (94)             | v1.2    | [Jiyuu](https://wiki.tockdom.com/wiki/Jiyuu)           | [World 9 Map](https://www.youtube.com/watch?v=m36ffJy6EJ8)        |
 |             | [Bowser's Termination Station](https://wiki.tockdom.com/wiki/Bowser%27s_Termination_Station) (95) | v1.2    | [SquireTurnbolt](https://wiki.tockdom.com/wiki/SquireTurnbolt), [TL](https://wiki.tockdom.com/wiki/TL) | [Bowser's Lava Lair](https://www.youtube.com/watch?v=jBHoH7IO9vk) |
