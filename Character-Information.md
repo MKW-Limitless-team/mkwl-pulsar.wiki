@@ -44,7 +44,7 @@ This page hosts information regarding characters, their stat spreads, and vehicl
 
 <img width="811" height="393" alt="image" src="https://github.com/user-attachments/assets/f4fe556d-4ccc-4594-8ba8-c5b4acd31126" />
 
-<img width="811" height="393" alt="image" src="https://github.com/user-attachments/assets/ba41dbe5-4926-482f-82b2-f1e708a2c537" />
+<img width="811" height="393" alt="image" src="https://github.com/user-attachments/assets/b80e6943-0ac9-41e5-b0c1-c6e308fcd4a3" />
 
 <img width="811" height="393" alt="image" src="https://github.com/user-attachments/assets/9cba510a-0d33-416f-84d3-1754436f1022" />
 
